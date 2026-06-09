@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36401.2 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{C9674DCB-5085-4A16-B785-4C70DD1589BD}") = "Import_SSIS", "Import_SSIS\Import_SSIS.dtproj", "{BBF05CF3-98D6-D81F-A9C2-6ED57FDAF0E9}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Development|Default = Development|Default
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BBF05CF3-98D6-D81F-A9C2-6ED57FDAF0E9}.Development|Default.ActiveCfg = Development
+		{BBF05CF3-98D6-D81F-A9C2-6ED57FDAF0E9}.Development|Default.Build.0 = Development
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5865CE3F-568E-4189-9326-338DDD4914A6}
+	EndGlobalSection
+EndGlobal

@@ -5,14 +5,14 @@
   DTS:CreationName="Microsoft.Package"
   DTS:CreatorComputerName="DINESHKUMAR"
   DTS:CreatorName="DINESHKUMAR\satha"
-  DTS:DTSID="{0C540DFE-38C5-4060-BACE-77A8AEE500E0}"
+  DTS:DTSID="{3CBD07D8-324E-45C4-9EB3-826A08D96EF3}"
   DTS:ExecutableType="Microsoft.Package"
   DTS:LastModifiedProductVersion="17.0.1016.0"
   DTS:LocaleID="16393"
-  DTS:ObjectName="Package"
+  DTS:ObjectName="SSISImport"
   DTS:PackageType="5"
-  DTS:VersionBuild="8"
-  DTS:VersionGUID="{B8AF51A3-3977-4CA3-8191-E8F434B12EF6}">
+  DTS:VersionBuild="9"
+  DTS:VersionGUID="{19526F6C-5216-4577-ABA7-DFFF3D5A719D}">
   <DTS:Property
     DTS:Name="PackageFormatVersion">8</DTS:Property>
   <DTS:ConnectionManagers>
